@@ -23,7 +23,7 @@ CREATE TABLE dbo.DpRecords (
     Cemetery NVARCHAR(200) NULL,
     BirthPlace NVARCHAR(100) NOT NULL,
     MotherFirstName NVARCHAR(100) NOT NULL,
-    MotherLastName NVARCHAR(100) NOT NULL,
+    MotherLastName NVARCHAR(50) NOT NULL,
     MotherMaidenName NVARCHAR(100) NULL,
     FatherFirstName NVARCHAR(100) NOT NULL,
     FatherLastName NVARCHAR(100) NOT NULL,
